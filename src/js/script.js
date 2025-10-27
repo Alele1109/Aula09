@@ -8,7 +8,9 @@ function trocar(cor){
  
 let imagens=[
 
-    "src/assets/corinthians.jpg"
+    "src/assets/corinthians.jpg",
+    "src/assets/simbolo.jpg",
+    "src/assets/camisa.jpg"
 ]
 
 // DECLARANDO A VARIAVEIS
